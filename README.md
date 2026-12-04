@@ -1,2 +1,1 @@
-# LOGCATBACKEND
-This Repo controls the backend of the Logical Backend Server
+# This is the repository for backend code of LogCat.
